@@ -12,4 +12,17 @@ only interested in predict churn
 - ![image](.attachments/67a2d92be3e1a547b900f5881ca9a321d1442627.png)
 - ![image](.attachments/efa10d59873fad4d65d00f4e199e9ca26ce4d07b.png)
 - ![image](.attachments/943720d8e1f3e0ca6f97ace18c3b282bcb41c6a4.png)
-- ![image](.attachments/da7cb32ef15350d87f7fb6683f14767820110955.png) 
+- ![image](.attachments/da7cb32ef15350d87f7fb6683f14767820110955.png)
+- ![image](.attachments/15daae9b2b7083efb4df7f5476e722edda970dc5.png)
+- ![image](.attachments/2425a83272a876c80b9aa00a894a18f090193bd1.png)
+- ![image](.attachments/f07ee5cc18e79fbfe014d86e6e44cfbeffc7766a.png)
+- recall = r
+- ![image](.attachments/38fdaf29b3909add09a663ba7a0cf8b256c8008b.png)
+- ![image](.attachments/81cf4ac9b1eb56e314db58e624ff9dd8a304cbc6.png)
+- model not as good as we thought it would be
+- ![image](.attachments/ed8de2afa994463e64649fea25e1e97117a88fd4.png)
+- ![image](.attachments/8667d15b30adc1489030416b2d0c636b99dafa45.png)
+- p = precision
+- ![image](.attachments/81232092a50420a14766e20766b79c76b0a2eab3.png)
+- confusion table
+- ![image](.attachments/ee2912c53a7762ac44797e59b40732d20cb09b44.png)
