@@ -6,4 +6,10 @@ only interested in predict churn
 ![image](.attachments/912216bd7be4a1560d9ead97b82be5c967ec04cb.png) 
 ![image](.attachments/78525d666f63801b84150a4bf7a7cc63c6ca7df8.png) 
 ![image](.attachments/4fb5d1ff9dc1c3e5a0db196dbb5c7b195d58bae9.png) 
-false positive is on the right
+- false positive is on the right
+- ![image](.attachments/560a81d626cae7cb739b2d7d976585f32a7eeb60.png) 
+- ![image](.attachments/3bdfcb339fd69ee0150402a876be54c9405d1350.png)
+- ![image](.attachments/67a2d92be3e1a547b900f5881ca9a321d1442627.png)
+- ![image](.attachments/efa10d59873fad4d65d00f4e199e9ca26ce4d07b.png)
+- ![image](.attachments/943720d8e1f3e0ca6f97ace18c3b282bcb41c6a4.png)
+- ![image](.attachments/da7cb32ef15350d87f7fb6683f14767820110955.png) 
